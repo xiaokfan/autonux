@@ -25,7 +25,9 @@ A decision-support workbench for Amazon sellers, connecting operational diagnost
 
 **Status:** Functional local demo (V04), using synthetic data. No live seller account connection or autonomous ad placement.
 
-[View the ASGW case study](projects/asgw/README.md).
+[View the ASGW case study and all five demo screenshots](projects/asgw/README.md).
+
+[![ASGW V04 operations dashboard — synthetic demonstration data](projects/asgw/01-ASGW-Operations-Dashboard.png)](projects/asgw/README.md)
 
 ### IndieForge
 
