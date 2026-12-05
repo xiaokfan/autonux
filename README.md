@@ -14,9 +14,18 @@ My work combines structured product development, multi-agent collaboration, huma
 
 | Project | Focus | Current stage |
 | --- | --- | --- |
+| [ASGW — Amazon Seller Growth Workbench](projects/asgw/README.md) | Seller operations, advertising planning and unit economics | Functional local demo (V04; synthetic data) |
 | IndieForge | Tool-agnostic AI product development | Development framework |
 | AI Short Drama | Portable agent skills and multimodal production | Candidate framework under validation |
 | Investment Research Copilot | Structured financial research workflows | Runnable frontend prototype |
+
+### ASGW — Amazon Seller Growth Workbench
+
+A decision-support workbench for Amazon sellers, connecting operational diagnostics, competitor research, advertising experiment planning, unit economics, and inventory risk assessment.
+
+**Status:** Functional local demo (V04), using synthetic data. No live seller account connection or autonomous ad placement.
+
+[View the ASGW case study](projects/asgw/README.md).
 
 ### IndieForge
 
